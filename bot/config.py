@@ -1,5 +1,8 @@
 import os
+from pathlib import Path
 
+from dotenv import load_dotenv
 
-BOT_TOKEN = os.getenv("BOT_TOKEN", "8654349706:AAHfn88XsE56hj33Ja9yOkxTOqSgwU-rMDY")
+load_dotenv(Path(__file__).resolve().parent.parent / ".env")
 
+BOT_TOKEN = os.getenv("BOT_TOKEN")
